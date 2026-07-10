@@ -1,12 +1,408 @@
 <!DOCTYPE html>
-<html>
-<head>
-<title>Page Title</title>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Biglang Gwapo Barber Shop | Sharp Cuts. Classic Style.</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-bright": "#fcf9f8",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "background": "#fcf9f8",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-secondary-container": "#fffbff",
+                        "on-secondary-fixed": "#410002",
+                        "surface-dim": "#dcd9d9",
+                        "on-secondary-fixed-variant": "#93000b",
+                        "surface-container-high": "#eae7e7",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#a7c8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "surface-container": "#f0eded",
+                        "secondary-container": "#e7151f",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb4ab",
+                        "on-tertiary-container": "#9b9c9c",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3a5f94",
+                        "outline-variant": "#c3c6d1",
+                        "primary": "#001e40",
+                        "on-primary-fixed": "#001b3c",
+                        "secondary-fixed": "#ffdad6",
+                        "secondary": "#bb0012",
+                        "outline": "#737780",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-surface": "#1c1b1b",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-surface-variant": "#43474f",
+                        "on-error-container": "#93000a",
+                        "surface": "#fcf9f8",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "primary-fixed": "#d5e3ff",
+                        "on-primary-container": "#799dd6",
+                        "primary-container": "#003366",
+                        "tertiary-container": "#323434",
+                        "tertiary": "#1d1f1f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "stack-md": "24px",
+                        "margin-desktop": "48px",
+                        "container-max": "1200px",
+                        "stack-lg": "48px",
+                        "base": "8px",
+                        "stack-sm": "12px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Work Sans"],
+                        "label-sm": ["Work Sans"],
+                        "body-md": ["Work Sans"],
+                        "headline-sm": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "display-lg-mobile": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "label-bold": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .barber-pole-border {
+            background-image: repeating-linear-gradient(45deg, #bb0012, #bb0012 20px, #ffffff 20px, #ffffff 40px, #001e40 40px, #001e40 60px, #ffffff 60px, #ffffff 80px);
+        }
+        .smooth-scroll { scroll-behavior: smooth; }
+        .text-glow-red { text-shadow: 0 0 10px rgba(187, 0, 18, 0.2); }
+    </style>
 </head>
-<body>
+<body class="bg-background text-on-background font-body-md smooth-scroll overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop h-20 max-w-container-max mx-auto bg-surface border-b border-primary/10">
+<div class="font-headline-sm text-headline-sm text-secondary">Biglang Gwapo</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-bold text-label-bold text-primary hover:text-secondary transition-colors" href="#services">Services</a>
+<a class="font-label-bold text-label-bold text-primary hover:text-secondary transition-colors" href="#about">About</a>
+<a class="font-label-bold text-label-bold text-primary hover:text-secondary transition-colors" href="#gallery">Gallery</a>
+<a class="font-label-bold text-label-bold text-primary hover:text-secondary transition-colors" href="#location">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary px-8 py-3 font-label-bold text-label-bold Active: scale-95 transition-transform hover:bg-primary transition-all">
+            Book Now
+        </button>
+</nav>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center overflow-hidden bg-white px-margin-mobile md:px-margin-desktop py-stack-lg">
+<div class="absolute right-0 top-0 w-1/2 h-full hidden lg:block opacity-10">
+<div class="barber-pole-border w-full h-full transform rotate-12 scale-150"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto w-full grid lg:grid-cols-2 gap-gutter items-center">
+<div class="space-y-stack-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary/10 border border-secondary/20 rounded-full">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-bold text-label-bold text-secondary uppercase tracking-widest">Premium Grooming</span>
+</div>
+<h1 class="font-display-lg-mobile md:text-display-lg font-display-lg text-primary leading-tight">
+                        Sharp Cuts.<br/><span class="text-secondary text-glow-red">Classic Style.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Experience the "Biglang Gwapo" transformation. We blend traditional craftsmanship with modern precision to bring out the finest version of you. Step in average, walk out extraordinary.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-white px-10 py-5 font-label-bold text-label-bold transition-all hover:shadow-xl hover:-translate-y-1">
+                            Book Appointment
+                        </button>
+<button class="border-2 border-primary text-primary px-10 py-5 font-label-bold text-label-bold hover:bg-surface-container-low transition-all">
+                            View Lookbook
+                        </button>
+</div>
+</div>
+<div class="relative hidden lg:block h-[600px]">
+<div class="absolute inset-0 border-8 border-secondary/20 -translate-x-6 translate-y-6"></div>
+<img class="w-full h-full object-cover relative z-10" data-alt="A high-end, professional portrait of a stylish man with a perfectly groomed, sharp classic haircut and beard in a vintage barber shop setting. The lighting is dramatic and warm, emphasizing the craftsmanship of the cut. The background features polished wood, antique mirrors, and leather barber chairs in a sophisticated palette of deep navy and rich mahogany." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0is4zoy0hf5O5oibfVmIdCHKGurzoEtvRtxIhBeazuBAVQd4GfojqMisZWoDHeyzxzzZ3lPkgUqH6ZcmpdOKxddl1qHrtvOthc7XOpHdbQPmfigBX9s7mj0nTxWf66d1nmbi4Zbob7J13h29eqW_SkE9bDwqw-Ve3E1eSyRLgIT-IfRARjw217p60XsgW-MSwKRq4W2lkttG2gdKGJ00uvYuJxcCrtiF3i8RWrGNt7QAdFIkXR20PWReex1-OTeLzFsFEhO_b9Cs"/>
+<div class="absolute bottom-10 -left-10 bg-white p-6 shadow-2xl z-20 border-l-4 border-secondary max-w-xs">
+<p class="font-body-md text-on-background italic">"The best haircut I've ever had. Truly lives up to the name."</p>
+<p class="font-label-bold text-secondary mt-2 text-label-bold">— Marco R., Loyal Client</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-stack-lg bg-surface-container-low px-margin-mobile md:px-margin-desktop" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Our Craft</h2>
+<p class="font-body-md text-on-surface-variant">Masterful services tailored to the modern gentleman.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter">
+<!-- Classic Haircut -->
+<div class="bg-white p-8 border border-primary/10 hover:shadow-2xl transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'wght' 300;">content_cut</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Classic Haircut</h3>
+<p class="font-body-md text-on-surface-variant mb-6 h-20">Precision cutting, tapered edges, and a traditional straight-razor finish on the neckline.</p>
+<div class="pt-6 border-t border-primary/10 flex justify-between items-center">
+<span class="font-label-bold text-label-bold text-primary">From $35.00</span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-all translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</div>
+</div>
+<!-- Beard Grooming -->
+<div class="bg-white p-8 border border-primary/10 hover:shadow-2xl transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'wght' 300;">face</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Beard Grooming</h3>
+<p class="font-body-md text-on-surface-variant mb-6 h-20">Sculpting, trimming, and conditioning your beard to complement your facial structure.</p>
+<div class="pt-6 border-t border-primary/10 flex justify-between items-center">
+<span class="font-label-bold text-label-bold text-primary">From $25.00</span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-all translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</div>
+</div>
+<!-- Royal Shave -->
+<div class="bg-white p-8 border border-primary/10 hover:shadow-2xl transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block" style="font-variation-settings: 'wght' 300;">soap</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Royal Shave</h3>
+<p class="font-body-md text-on-surface-variant mb-6 h-20">The ultimate experience: hot towels, pre-shave oil, thick lather, and a smooth straight-razor shave.</p>
+<div class="pt-6 border-t border-primary/10 flex justify-between items-center">
+<span class="font-label-bold text-label-bold text-primary">From $45.00</span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-all translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-stack-lg bg-white overflow-hidden px-margin-mobile md:px-margin-desktop" id="about">
+<div class="max-w-container-max mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container p-4">
+<img class="w-full h-full object-cover grayscale brightness-90 contrast-125" data-alt="A vintage black and white photograph style image of a classic barber shop interior from the 1950s. The focus is on a traditional leather barber chair with chrome details and a nearby wooden station holding glass tonic bottles and metal combs. The lighting is soft and moody, evoking a sense of history, heritage, and timeless masculine style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHEYpZXo9LDAYtyw0J_bt4WMDhiNfRu7cnCaycUarD4aKcRibBdqWjhaCM5fyGpvMAh6VRXN7M5JLujrX7eRVXvKsk_mD8fdfudmdVZZc-wrSMt5eNdjbDKZHz86C1gKT3pEUcIhQyhri6Jsaib5TPfwpGAXS4znvXiPq9ysWqDaE46Q0YlE3n50kyP2Wi0Riapqzil-uyBQhWQ9bEM0Afzy4RnSVU9tFdherBPey3uAyorXSnzcBTvjgZ7Bgdk5Jn3d0axsRjbLM"/>
+</div>
+<div class="absolute -top-10 -right-10 w-48 h-48 barber-pole-border opacity-20 -z-10 rounded-full"></div>
+</div>
+<div class="space-y-6">
+<h2 class="font-headline-md text-headline-md text-primary">The "Biglang Gwapo" Philosophy</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">
+                        "Gwapo isn't just an appearance; it's a feeling of renewed confidence."
+                    </p>
+<p class="font-body-md text-on-surface-variant">
+                        Founded on the belief that a great haircut can change a man's entire perspective, Biglang Gwapo (meaning "Suddenly Handsome") was born. We've taken the spirit of the traditional neighborhood barber shop and elevated it with modern techniques and premium service. 
+                    </p>
+<p class="font-body-md text-on-surface-variant">
+                        Every chair at Biglang Gwapo is a sanctuary where craftsmanship meets conversation. We don't just cut hair; we curate your identity. Our barbers are artisans who understand the architecture of the head and the texture of the hair, ensuring every snip is deliberate.
+                    </p>
+<div class="grid grid-cols-2 gap-gutter pt-4">
+<div>
+<div class="font-display-lg text-secondary mb-1">15+</div>
+<div class="font-label-bold text-label-bold text-primary uppercase">Years Expertise</div>
+</div>
+<div>
+<div class="font-display-lg text-secondary mb-1">10k+</div>
+<div class="font-label-bold text-label-bold text-primary uppercase">Happy Clients</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-stack-lg bg-primary px-margin-mobile md:px-margin-desktop" id="gallery">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-gutter mb-16">
+<div class="text-left">
+<h2 class="font-headline-md text-headline-md text-white mb-4">Masterpiece Gallery</h2>
+<p class="font-body-md text-surface-variant">A showcase of our latest precision cuts and transformations.</p>
+</div>
+<a class="text-secondary font-label-bold text-label-bold border-b border-secondary pb-1 flex items-center gap-2" href="#">
+                        View Full Portfolio
+                        <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="space-y-4">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A detailed close-up of a sharp fade haircut on a young man, showing the perfectly blended skin fade and clean-cut line at the temple. The hair on top is styled in a modern textured quiff. The lighting is cool and professional, emphasizing the sharpness of the lines against a dark navy studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj3y_S-1SMnXSBwXHhOICLPVxUYIA3cg1WvJQ5tCNze67C8rtPpkuYtko-aGTtcWmQXrAlWD2fbDGT9FH2795vnuVnsSaLc19-KPttB_bPoRGBDvTPp2-srevN5cOYEqmya3SMjCCe7NH9ucyWaVlnfnqsZ_v0VV4jXPSgW9aHWmR_t9uPeb4P9gmQ0M7SosqHJ6iKJeoQVOYkNgcQICjWD6rNj50Cp4PaqVH3kceKUt4RhT1D-BjoD5LMhv1RIfBEUpm679ggAlo"/>
+</div>
+<div class="aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A man with a thick, well-maintained beard receiving a grooming service. A professional barber is using a straight razor to define the cheek line. Steam from a hot towel is visible in the background, creating an atmosphere of luxurious male pampering and attention to detail in a classic barbering environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8fQX1nUCsaBQ_3o7q9g4SNacOrqoWE8kNVzV0kMXjbVWY1EUn0E8Ftm7tOrA9SX_eHlfyE87WVn9ZRNwP-AOXturCzDXQevSoAoLJ06dJakhqxlM2v0Jo_wzot6y5P-KzvINCu9RJoX2NQyRoNMoCTu8hAfcn5QHNbcgxlQgkHgpatNdHrPnEzJnUBGB76VF4qtmrHev2FCiK5Ho9bjdVGeb4T_pdp71oZiliaKq945-rkXzwTs09lfh-ZVTXOjmANxFzLOIpYH8"/>
+</div>
+</div>
+<div class="space-y-4 pt-12 md:pt-24">
+<div class="aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A classic side-part pompadour hairstyle on a middle-aged man, showcasing a glossy, high-shine finish. The haircut is sophisticated and timeless. The photo is taken in a professional barber shop with glowing warm lights and hints of vintage grooming products in the blurred background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHSU7P5Mz63q8cEuMlDetisgAnN24rVDdXz_AIUJCT6A35xZ1u-CLXnCPwr12aqxP04f5WDwIncoPVwglJI1lz2KWXD5kZgkRb499DToUCVMxYy0VoWIe07U_UUakcEQg4711U4W5TS7FacsgMJgPNYDtgNoV5BcpM287aAQpl5ChQiD7B4DNXpBC00Ss6p6TdmZYxBA-qpre-Kfx0GdOj3CFc-DjqZwIKUR_P2uzslNQrzwRJ6LyYyyw4v9mQHngX5D53IUuvNrQ"/>
+</div>
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A creative, modern haircut featuring a subtle surgical line design on the side of a clean fade. The styling is edgy yet professional. The lighting creates high contrast, highlighting the precision of the barber's handiwork against a clean white brick wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7t_RCh28X3sVe64SfBWOsOnlmYAehGnW-sBV2axu-ouPv8gIpFwHZwAQVer4nADzdk1VG9JdPftLx4hNJcWVQLdvIwHJGPKBzdabVSUsU_ZcxqJcr37viaY82Vo9XfDbhvNdTdqDWLrQzPC5OXHY4Mn3KamaGzfEwUHhP3Xx6_K5IITLeDGHv6Qa97c7iSgK3E2VjYUU2UW8akQfKo3JFkxXrtSJxYUgy5zW_hE3R4mfbJtn4NSy65SwlZ3-fnnnj1PvbUaPZzTo"/>
+</div>
+</div>
+<div class="space-y-4">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="An overhead artistic shot of barber tools including silver shears, a wooden brush, and a vintage-style spray bottle arranged neatly on a marble countertop. The composition is elegant and minimal, emphasizing the professional toolkit used for high-end grooming at Biglang Gwapo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPzm0HMDwNAiMQ3zo2eePbqh3HRzZ7QHyj86U2osJl4VMhM23q7O7ETy14ILnuqklXE993-B1FnToqIu8IpgXP_qvZ3KF2FIcPwtzy2ayYbo27hnDSlbJtXsNNPcRGVjg-pO7gU8XIs8XXAY0pScRkb0VPQc0B2AJL7V1XlG2Ja4D7aHJvb4o1PHokesPqM1byzA1R6FkcdlTFuOAcvPoNEB4-lWZ5UDg3uj0Xtrrfs8oHpAPCtm3N6gUHxo-VE_diGimlmYUrQs4"/>
+</div>
+<div class="aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A 'before and after' split image showing a dramatic transformation from a shaggy, unkempt look to a polished, sharp corporate haircut and clean shave. The contrast highlights the effectiveness of the 'Biglang Gwapo' philosophy in enhancing a client's appearance and confidence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa6cqgTCqShnG6tkkQJyATbrn9dU883tXMboTWqQj6bIR4NFu0HS3bfp3I5iPet6GK69hM4inXTJoEZgeazwpnxCfcU297yFar_MsLx1p-_Uai0LeZkQbz3HbgTrwyJ_MMJtraKe3zYVln1lsrJJX-I1lL50Y0B8an0Zs9WH7E05r4BEmHAlqRvaT4e2zBawfVXLscJweVg4zbiZmm33CnANulVntsu-jQbcuOAPuaar8h5XOb1ksWWZ5dH8dCO0RYAGrkPAh8WQ8"/>
+</div>
+</div>
+<div class="space-y-4 pt-8 md:pt-16">
+<div class="aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Close up of a barber applying shaving cream with a badger hair brush to a client's face. The thick, rich lather is the focus, suggesting a luxurious and traditional shaving experience. The colors are warm and inviting, emphasizing the sensory aspects of the service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOGewXh0oiVVBxvFCc_pAdyaQb-2PbTyCv5nLUrruMlb-HAMRcumHGqBsb1f-2NI6AKyV_NvGiswuWOBwRyjYYQagvdQDL10StjbCFHYJ6FBlM80tEGdlUTvzBW269jZ-rSu98he46dRef1EGzpshzIu83u69pNbdThHm1HMSPp8gRVL4XlN5-KD2pNTzfQxC7-s2zCemLR-ak3-cLVFZz1lbpkaNejDiIJQ-QSduV6VhV5s8KoKpf6AFT9F9lAdXobtDI9w-_3jQ"/>
+</div>
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Portrait of a satisfied client looking in a vintage mirror after his haircut. He is adjusting his collar and smiling slightly, reflecting the confidence boost of a fresh cut. The reflection shows the bustling but organized barber shop interior with its classic red, white, and blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLpsWYw0ASkn9Eyqx_I0LaGxFwgdLkSXUcuaixXZpNrF_zbcpRK3skKFRDz7U6nm2G6VfrlMRFOODuaSdNPcTjaLebMkSWMXNhnw_KjgsFh6V4mhgea_69CnYp1dffCpQh1_F_oJp568iMTL4v7jcVLrKY7xV0bCEjUv0vM2oJQ4UfnIT2qemG4Jma12kyOgIm0ziMETWpAWnsVMIcEWZyTlrOqcpuilw909mc8GuEmTjsFtfJdMxXThxkbJJjPL_887en8Qltcvw"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Hours Section -->
+<section class="py-stack-lg bg-surface px-margin-mobile md:px-margin-desktop" id="location">
+<div class="max-w-container-max mx-auto grid lg:grid-cols-2 gap-gutter">
+<div class="bg-white p-10 border border-primary/10 space-y-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary">Visit the Shop</h2>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div>
+<p class="font-label-bold text-label-bold text-primary">Our Address</p>
+<p class="font-body-md text-on-surface-variant">123 Heritage Lane, Old Town District<br/>Manila, Philippines 1001</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<div class="w-full">
+<p class="font-label-bold text-label-bold text-primary mb-2">Opening Hours</p>
+<div class="grid grid-cols-2 gap-y-2 font-body-md text-on-surface-variant">
+<span>Mon - Fri:</span> <span class="text-right">9:00 AM - 8:00 PM</span>
+<span>Saturday:</span> <span class="text-right">8:00 AM - 6:00 PM</span>
+<span>Sunday:</span> <span class="text-right font-bold text-secondary">Closed</span>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">call</span>
+<div>
+<p class="font-label-bold text-label-bold text-primary">Phone</p>
+<p class="font-body-md text-on-surface-variant">+63 (02) 888-GWAPO</p>
+</div>
+</div>
+</div>
+<div class="pt-6">
+<button class="w-full bg-secondary text-white py-4 font-label-bold text-label-bold transition-all hover:bg-secondary-container">
+                            Get Directions
+                        </button>
+</div>
+</div>
+<div class="relative min-h-[400px] border border-primary/10">
+<div class="absolute inset-0 bg-surface-container-low flex items-center justify-center">
+<div class="text-center p-8">
+<span class="material-symbols-outlined text-6xl text-primary/20 mb-4 block">map</span>
+<p class="font-label-bold text-primary/40 uppercase tracking-widest">Interactive Map Placeholder</p>
+</div>
+<!-- Using data-location as per instructions -->
+<div class="hidden" data-location="Manila, Philippines" style=""></div>
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A stylized map graphic of the Manila Old Town district, highlighted with a red pin for Biglang Gwapo Barber Shop. The map uses a clean, light-mode design with deep blue for water and primary roads, and soft grey for secondary streets, perfectly matching the shop's brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPqDnnMJC3j8RdIlk-DBR4DZFGJfUZriMMmJZklrcufh4midaQzbR7ZsQrBZtz7-6ct5lHkLi3NABPDO9nMDnew6HnQfQui8uH6KeWnQeuN0_CTqpK9Dz5H9dozXbcdqqEEZ-qset15GYngLv85Wc4H0iMDvUpbJlGMWHRPwonfEhUtbGUlS1Yq5GxEOk9Q3SyLQESE7rp5XeethFfDs2y7rEUFxqC-PG4REQ_tJippeQrr6lVRbqUM33I8Jxh0G0VOfvIvF-k9t8"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-desktop flex flex-col md:flex-row justify-between items-start gap-gutter bg-primary text-on-primary border-t border-white/10">
+<div class="max-w-xs space-y-4">
+<div class="font-headline-md text-headline-md text-secondary">Biglang Gwapo</div>
+<p class="font-body-md text-surface-variant">The standard for men's grooming excellence. Traditional service with modern results.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-16 gap-y-8">
+<div class="space-y-4">
+<p class="font-label-bold text-label-bold text-secondary-fixed font-bold">Services</p>
+<div class="flex flex-col gap-2 font-body-md text-surface-variant">
+<a class="hover:text-secondary transition-colors" href="#">Haircuts</a>
+<a class="hover:text-secondary transition-colors" href="#">Beard Trim</a>
+<a class="hover:text-secondary transition-colors" href="#">Royal Shave</a>
+<a class="hover:text-secondary transition-colors" href="#">Head Massage</a>
+</div>
+</div>
+<div class="space-y-4">
+<p class="font-label-bold text-label-bold text-secondary-fixed font-bold">Shop</p>
+<div class="flex flex-col gap-2 font-body-md text-surface-variant">
+<a class="hover:text-secondary transition-colors" href="#">About Us</a>
+<a class="hover:text-secondary transition-colors" href="#">Our Barbers</a>
+<a class="hover:text-secondary transition-colors" href="#">Careers</a>
+<a class="hover:text-secondary transition-colors" href="#">Feedback</a>
+</div>
+</div>
+</div>
+<div class="w-full md:w-auto border-t md:border-t-0 border-white/10 pt-8 md:pt-0">
+<p class="font-body-md text-surface-variant mb-4">© 2024 Biglang Gwapo Barber Shop. All Rights Reserved.</p>
+<div class="flex flex-wrap gap-x-6 gap-y-2 font-label-sm text-label-sm uppercase tracking-widest text-surface-variant/60">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
 
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
+        // Simple sticky header background change
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body></html>
